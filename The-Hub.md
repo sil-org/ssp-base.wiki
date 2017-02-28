@@ -1,5 +1,3 @@
-# The Hub
-
 ## SP Metadata in the Hub
 The Hub has a unique way of managing metadata for SP's. Normally, there is a special file that holds all the SP metadata
 ( .../simplesamlphp/simplesamlphp/metadata/saml20-sp-remote.php).  In the hub, by contrast, that file has php code that
