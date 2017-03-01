@@ -1,8 +1,11 @@
-## SP Metadata in the Hub
-The Hub has a unique way of managing metadata for SP's. Normally, there is a special file that holds all the SP metadata
-( .../simplesamlphp/simplesamlphp/metadata/saml20-sp-remote.php).  In the hub, by contrast, that file has php code that
-pulls metadata in from other files in that folder and its sub-folders.  It will try to pull in metadata from any file 
-that has a name that matches "sp-*.php".
+## SP Remote Metadata in the Hub
+
+The Hub has a unique way of managing metadata for remote SP's. Normally, there is a special file that holds all 
+the remote SP metadata ( .../simplesamlphp/simplesamlphp/metadata/saml20-sp-remote.php).  
+In the hub, by contrast, that file has php code that pulls metadata in from other files in that folder and 
+its sub-folders. **Warning:** it's best not to modify the hub's saml20-sp-remote.php file.
+
+It pulls in metadata from any file (in or under the metadata/ folder) that has a name that matches **"sp-\*.php"**.
 
 For that to work, those files need to return the metadata in an array. For example,
 ```php
@@ -24,7 +27,7 @@ return [
 ```
 
 This setup allows for SP metadata to be organized in separate folders and files. For example, you can have the following 
-folder structure under the **metadata** folder.
+folder structure under the **metadata/** folder.
 
  * first_org/
    * sp-team11.php
@@ -33,3 +36,44 @@ folder structure under the **metadata** folder.
    * sp-team21.php
    * sp-team22.php
    
+## IDP Remote Metadata in the Hub
+The Hub has a unique way of managing metadata for remote IDP's. Normally, there is a special file that holds all 
+the remote IDP metadata ( .../simplesamlphp/simplesamlphp/metadata/saml20-idp-remote.php).  
+In the hub, by contrast, that file has php code that pulls metadata in from other files in that folder and 
+its sub-folders. **Warning:** it's best not to modify the hub's saml20-idp-remote.php file.
+
+It pulls in metadata from any file (in or under the metadata/ folder) that has a name that matches **"idp-\*.php"**.
+
+For that to work, those files need to return the metadata in an array. For example,
+```php
+/**
+ * SAML 2.0 remote IDP metadata for SimpleSAMLphp.
+ * Each entry in the array is the metadata for one IDP.
+ */
+return [
+    "the-first-idp" => [
+        'metadata-set' => 'saml20-idp-remote',
+        ...
+    ],
+    ...
+    "the-last-idp" => [
+        'metadata-set' => 'saml20-idp-remote',
+         ...
+    ]
+];
+```
+
+## SP Hosted Metadata in the Hub
+This can be the basic smal20-sp-hosted.php file you would normally use with simplesamlphp
+
+## IDP Hosted Metadata in the Hub
+In order for the Hub to know when not to force reauthentication, it's important to include the following in 
+your .../metadata/saml20-idp-hosted.php metadata stanza.
+
+```
+   'authproc' => [
+       95 => [
+                 'class' =>'sildisco:TrackIdps',
+             ]
+   ],
+```
