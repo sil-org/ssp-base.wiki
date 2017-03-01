@@ -36,6 +36,11 @@ folder structure under the **metadata/** folder.
    * sp-team21.php
    * sp-team22.php
    
+In order to **limit which IDP's** the hub will expose to a certain SP, it's recommended that you include the following
+in each of the SP's metadata entry. 
+
+`'IDPList' => ['idp1_metadata_key', 'idp2_metadata_key'],` 
+   
 ## IDP Remote Metadata in the Hub
 The Hub has a unique way of managing metadata for remote IDP's. Normally, there is a special file that holds all 
 the remote IDP metadata ( .../simplesamlphp/simplesamlphp/metadata/saml20-idp-remote.php).  
@@ -77,3 +82,8 @@ your .../metadata/saml20-idp-hosted.php metadata stanza.
              ]
    ],
 ```
+
+In order to allow the Hub to use the sildisco modules to add an identifier for an IDP to the NameID attribute or the 
+group membership entries, it's important to **include the following** in each IDP's metadata entry.
+
+`'IDPNamespace' => 'idp1-label', // a short identifing string for the idp`
