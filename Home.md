@@ -5,6 +5,8 @@ between saml Service Providers (SP's) and saml Identity Providers (IDP's).  The 
 **Identity Provider** that makes use of the silauth simplesamlphp module which implements custom business logic and 
 password migration from LDAP to DB.
 
+For more detailed information see [the simplesamlphp documentation](https://simplesamlphp.org/docs/1.14/).
+
 # The Hub
 **The Hub** is a simplesamlphp setup that provides a link between SP's and IDP's.  It includes a **discovery page** for users to 
 choose which IDP to use for authentication.  The discovery page is a combination of simplesamlphp, the 
