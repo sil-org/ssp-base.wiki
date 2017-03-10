@@ -68,6 +68,11 @@ return [
 ];
 ```
 
+#### Limiting which SP's can use an IDP
+In order to do this, add an array entry to the IDP remote metadata with 'SPList' as the key and array of SP entity ID's as the value.  For example, 
+
+```  'SPList' => ['https://our-first-sp.org', ... ] ```
+
 ## SP Hosted Metadata in the Hub
 This can be the basic smal20-sp-hosted.php file you would normally use with simplesamlphp
 
