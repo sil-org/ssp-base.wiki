@@ -1,3 +1,6 @@
+### For More Information see
+https://github.com/silinternational/simplesamlphp-module-sildisco/wiki/The-Hub
+
 ## SP Remote Metadata in the Hub
 
 The Hub has a unique way of managing metadata for remote SP's. Normally, there is a special file that holds all 
