@@ -72,7 +72,7 @@ return [
 ```
 
 #### Limiting which SP's can use an IDP
-In order to do this, add an array entry to the IDP remote metadata with 'SPList' as the key and array of SP entity ID's as the value.  For example, 
+In order to do this, add an array entry to the IDP remote metadata with 'SPList' as the key and an array of SP entity ID's as the value.  For example, 
 
 ```  'SPList' => ['https://our-first-sp.org', ... ] ```
 
