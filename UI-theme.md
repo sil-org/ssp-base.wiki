@@ -1,0 +1,1 @@
+The Hub and the IDP both use the UI theme provided by https://github.com/silinternational/simplesamlphp-module-material.
