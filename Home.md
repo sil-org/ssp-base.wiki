@@ -1,9 +1,8 @@
 # Overview
 
 This repo is intended to provide two types of **simplesamlphp** setups. The first is a saml **hub/bridge/proxy** to be used 
-between saml Service Providers (SP's) and saml Identity Providers (IDP's).  The second setup is for an 
-**Identity Provider** that makes use of the silauth simplesamlphp module which implements custom business logic and 
-password migration from LDAP to DB.
+between saml Service Providers (SP's) and saml Identity Providers (IDP's).  The second setup is for a simplesamlphp
+**Identity Provider**.
 
 See also [the simplesamlphp documentation](https://simplesamlphp.org/docs/1.14/).
 
