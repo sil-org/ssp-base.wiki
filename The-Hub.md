@@ -71,6 +71,11 @@ return [
 ];
 ```
 
+In order to allow the Hub to use the sildisco modules to add an identifier for an IDP to the NameID attribute or the 
+group membership entries, it's important to **include the following** in each IDP's metadata entry.
+
+`'IDPNamespace' => 'idp1-label', // a short identifing string for the idp`
+
 #### Limiting which SP's can use an IDP
 In order to do this, add an array entry to the IDP remote metadata with 'SPList' as the key and an array of SP entity ID's as the value.  For example, 
 
@@ -91,7 +96,3 @@ your .../metadata/saml20-idp-hosted.php metadata stanza.
    ],
 ```
 
-In order to allow the Hub to use the sildisco modules to add an identifier for an IDP to the NameID attribute or the 
-group membership entries, it's important to **include the following** in each IDP's metadata entry.
-
-`'IDPNamespace' => 'idp1-label', // a short identifing string for the idp`
