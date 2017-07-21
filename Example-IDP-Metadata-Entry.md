@@ -4,13 +4,13 @@
      */
     'https://idp.ourorg.org' => [
         'enabled' => false,  // true,
-        'betaEnabled' => true,  // false,
+        'betaEnabled' => true,  // false,   // For beta testing this IDP
         'metadata-set' => 'saml20-idp-remote',
         'entityid' => 'https://idp.ourorg.org',
         'name' => [
             'en' => 'Our Org',
         ],
-        'SPList' => [
+        'SPList' => [  // The Hub will only allow these SP's to make use of this IDP
             'https://sp.ourorg.org',
             'https://staff.ourorg.org',
         ],
