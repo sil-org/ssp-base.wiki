@@ -10,4 +10,4 @@ Some of the configuration values are populated by environment variables.
 * SECRET_SALT  # A long string for generating a secure hash of a value.
 * IDP_NAME # The name of the IDP to display to the user
 
-The full list of environment variables can be found at the top of the config.php file
+The full list of configuration related environment variables can be found at the top of the config.php file
