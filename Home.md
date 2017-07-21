@@ -18,4 +18,6 @@ The Hub serves as an IDP to multiple SP's, and it serves as an SP to multiple ID
 
 
 # The Identity Provider
-**TODO**
+This repo also provides the necessary components for a saml IDP using simplesamlphp.
+
+** TODO: add a page of docs for the IDP **
